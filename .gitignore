@@ -25,6 +25,7 @@
 # ---------- Keil MDK / uVision ----------
 Objects/
 Listings/
+Output/
 DebugConfig/
 RTE/
 *.uvguix.*
