@@ -1,0 +1,89 @@
+# ==========================================================
+# 嵌入式 C 项目通用 .gitignore
+# 原则：只排除「编译/调试生成物」和「本机环境文件」，
+#       保留源码(.c/.h/.s)、工程配置(.uvprojx/.ioc)、链接脚本(.ld/.sct)
+# ==========================================================
+
+# ---------- 通用编译产物 ----------
+*.o
+*.obj
+*.a
+*.lib
+*.elf
+*.bin
+*.hex
+*.s19
+*.mot
+*.map
+*.lst
+*.su
+*.d
+*.i
+*.pdb
+*.idb
+
+# ---------- Keil MDK / uVision ----------
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.lnp
+*.crf
+*.dep
+*.iex
+*.tra
+*.use
+JLinkLog.txt
+JLinkSettings.ini
+*.bak
+
+# ---------- STM32CubeIDE / Eclipse ----------
+Debug/
+Release/
+.settings/
+.metadata/
+*.launch
+
+# ---------- IAR EWARM ----------
+settings/
+*.ewd
+*.dni
+*.wsdt
+*.wsfw
+*.pbd
+*.pbw
+*.wspos
+*.browse
+
+# ---------- PlatformIO ----------
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ---------- CMake / Make ----------
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile.bak
+
+# ---------- 系统 / 编辑器 ----------
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ---------- 日志 / 临时 ----------
+*.tmp
+*.temp
+*.log
